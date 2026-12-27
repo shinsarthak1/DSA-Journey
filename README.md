@@ -11,15 +11,4 @@ It includes:
 🧠 DSA concepts & problem solutions
 📈 Daily learning progress
 
-🧠 DSA with C++
-Topic	Status
-Arrays	🔄 Learning
-Strings	⬜ Upcoming
-Hashing	⬜ Upcoming
-Two Pointers	🔄 Learning
-Sliding Window	⬜ Upcoming
-Linked List	🔄 Learning
-Stack & Queue	⬜ Upcoming
-Trees	⬜ Upcoming
-Graphs	⬜ Upcoming
-Dynamic Programming	⬜ Upcoming
+
